@@ -1,0 +1,9 @@
+services:
+  api:
+    build:
+      target: dev
+    volumes:
+      - ./api:/app
+    command: ["node", "--watch", "server.js"]
+    environment:
+      NODE_ENV: development
